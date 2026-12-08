@@ -1,0 +1,16 @@
+app_name = "Health check"
+debug = true
+
+[telegram]
+token = ""
+group = ''
+
+[endpoint]
+list = [
+    'https://google.com',
+    'https://google.com',
+    'https://google.com',
+    'https://google.com',
+    'https://google.com',
+    'https://google.com',
+]
