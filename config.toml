@@ -7,6 +7,5 @@ group = ''
 
 [endpoint]
 list = [
-    'https://dev.free.uz/ru/api/health-check/',
-    'https://dev.freelance.kz/ru/api/health-check/',
+
 ]
