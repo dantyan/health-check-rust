@@ -7,10 +7,6 @@ group = ''
 
 [endpoint]
 list = [
-    'https://google.com',
-    'https://google.com',
-    'https://google.com',
-    'https://google.com',
-    'https://google.com',
-    'https://google.com',
+    'https://dev.free.uz/ru/api/health-check/',
+    'https://dev.freelance.kz/ru/api/health-check/',
 ]
